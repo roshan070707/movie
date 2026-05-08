@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trending Movies</title>
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+
+  <nav>
+    <h1>movie</h1>
+
+    <ul>
+      <li><a href="../index.html" class="nav-link">Home</a></li>
+      <li><a href="trending.html" class="nav-link">Trending</a></li>
+      <li><a href="toprated.html" class="nav-link">Top Rated</a></li>
+      <li><a href="watchlist.html" class="nav-link">Watchlist</a></li>
+    </ul>
+  </nav>
+
+  <h1 class="page-title">Trending Movies</h1>
+
+  <div class="page-copy">
+    <p>These are the movies people are watching most right now. Trending picks are selected for high interest, excitement, and buzz.</p>
+    <p>Check back often to see what's popular and discover new favorites in action, sci-fi, and drama.</p>
+  </div>
+
+  <section class="movies-container" id="moviesContainer"></section>
+
+  <script src="../js/movies.js"></script>
+  <script src="../js/ui.js"></script>
+
+  <script>
+    const trendingMovies = movies.filter(m => m.rating >= 7.5).sort((a, b) => b.rating - a.rating);
+    displayMovies(trendingMovies);
+  </script>
+
+</body>
+</html>

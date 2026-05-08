@@ -1,0 +1,39 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Recommendation</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <h1>movie</h1>
+
+    <ul>
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="pages/trending.html" class="nav-link">Trending</a></li>
+      <li><a href="pages/toprated.html" class="nav-link">Top Rated</a></li>
+      <li><a href="pages/watchlist.html" class="nav-link">Watchlist</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <h2>Recommended Movies</h2>
+
+    <input type="text" id="searchInput" placeholder="Search movies...">
+  </section>
+
+  <section class="recommendation" id="recommendation"></section>
+
+  <section class="movies-container" id="moviesContainer">
+  </section>
+
+  <script src="js/movies.js"></script>
+  <script src="js/watchlist.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/script.js"></script>
+
+</body>
+</html>

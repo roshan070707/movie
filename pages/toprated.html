@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top Rated Movies</title>
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+
+  <nav>
+    <h1>movie</h1>
+
+    <ul>
+      <li><a href="../index.html" class="nav-link">Home</a></li>
+      <li><a href="trending.html" class="nav-link">Trending</a></li>
+      <li><a href="toprated.html" class="nav-link">Top Rated</a></li>
+      <li><a href="watchlist.html" class="nav-link">Watchlist</a></li>
+    </ul>
+  </nav>
+
+  <h1 class="page-title">Top Rated Movies</h1>
+
+  <div class="page-copy">
+    <p>This list highlights the highest-rated films in the collection. These titles are recommended for their strong stories, performances, and lasting impact.</p>
+    <p>Browse the best movies across genres and add the ones you want to watch to your personal list.</p>
+  </div>
+
+  <section class="movies-container" id="moviesContainer"></section>
+
+  <script src="../js/movies.js"></script>
+  <script src="../js/ui.js"></script>
+
+  <script>
+    const topRatedMovies = movies.sort((a, b) => b.rating - a.rating);
+    displayMovies(topRatedMovies);
+  </script>
+
+</body>
+</html>

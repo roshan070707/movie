@@ -1,0 +1,388 @@
+* {
+  box-sizing: border-box;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+body {
+  background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%);
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background: linear-gradient(90deg, #1a1a2e 0%, #16213e 100%);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #00d4ff;
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+}
+
+nav h1 {
+  background: linear-gradient(120deg, #00d4ff, #4dd7ff, #00d4ff);
+  background-size: 200% 200%;
+  color: transparent;
+  -webkit-background-clip: text;
+  font-size: 28px;
+  margin: 0;
+  text-transform: lowercase;
+  letter-spacing: 2px;
+  font-weight: 700;
+  text-shadow: 0 0 12px rgba(0, 212, 255, 0.5);
+  cursor: pointer;
+}
+
+nav h1:hover {
+  animation: waterflow 2s linear infinite;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  color: #ccc;
+  font-weight: 500;
+  position: relative;
+  padding: 8px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-link:hover {
+  color: #00d4ff;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.8);
+  border-bottom-color: rgba(0, 212, 255, 0.7);
+}
+
+.nav-link:focus-visible,
+.nav-link:active {
+  outline: none;
+  box-shadow: none;
+}
+
+@keyframes waterflow {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(180deg, rgba(0, 212, 255, 0.1) 0%, rgba(0, 212, 255, 0) 100%);
+}
+
+.hero h2 {
+  margin-bottom: 30px;
+  font-size: 48px;
+  color: #00d4ff;
+  text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+  font-weight: 700;
+}
+
+#searchInput {
+  padding: 14px 18px;
+  width: 350px;
+  border: 2px solid #00d4ff;
+  background: rgba(0, 212, 255, 0.05);
+  border-radius: 10px;
+  outline: none;
+  color: white;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.2);
+}
+
+#searchInput:focus {
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+  background: rgba(0, 212, 255, 0.1);
+}
+
+#searchInput::placeholder {
+  color: #888;
+}
+
+.movies-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.movie-card {
+  background: linear-gradient(135deg, #1f1f2e 0%, #2a2a3e 100%);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.1);
+}
+
+.movie-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 0 30px rgba(0, 212, 255, 0.5);
+  border: 1px solid #00d4ff;
+}
+
+.movie-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  transition: all 0.3s ease;
+}
+
+.movie-card:hover img {
+  filter: brightness(1.1);
+}
+
+.movie-info {
+  padding: 15px;
+}
+
+.movie-info h3 {
+  margin-bottom: 10px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.movie-info p {
+  color: #aaa;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.movie-info button {
+  padding: 10px 14px;
+  border: 2px solid #00d4ff;
+  background-color: transparent;
+  color: #00d4ff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.movie-info button:hover {
+  background-color: #00d4ff;
+  color: #0a0e27;
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.8);
+  transform: scale(1.05);
+}
+
+.recommendation {
+  padding: 0 40px 30px;
+}
+
+.recommendation-card {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border: 1px solid #00d4ff;
+  border-radius: 14px;
+  padding: 22px;
+  margin: 0 auto 30px;
+  max-width: 1000px;
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.recommendation-card:hover {
+  box-shadow: 0 0 30px rgba(0, 212, 255, 0.4);
+}
+
+.recommendation-card h3 {
+  margin-bottom: 10px;
+  color: #00d4ff;
+}
+
+.recommendation-card p {
+  color: #aaa;
+  margin-bottom: 14px;
+}
+
+.recommendation-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.recommendation-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  background: linear-gradient(135deg, #2a2a3e 0%, #3a3a4e 100%);
+  border: 1px solid #00d4ff;
+  border-radius: 999px;
+  color: #00d4ff;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.recommendation-pill:hover {
+  box-shadow: 0 0 15px rgba(0, 212, 255, 0.6);
+  background: #00d4ff;
+  color: #0a0e27;
+}
+
+.watchlist-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #1f1f2e 0%, #2a2a3e 100%);
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  transition: all 0.3s ease;
+}
+
+.watchlist-item:hover {
+  border: 1px solid #00d4ff;
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.4);
+}
+
+.remove-button {
+  padding: 10px 14px;
+  border: 2px solid #ff6b6b;
+  background-color: transparent;
+  color: #ff6b6b;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.remove-button:hover {
+  background-color: #ff6b6b;
+  color: white;
+  box-shadow: 0 0 15px rgba(255, 107, 107, 0.6);
+  transform: scale(1.05);
+}
+
+.watchlist-empty {
+  text-align: center;
+  padding: 40px;
+  background: linear-gradient(135deg, #1f1f2e 0%, #2a2a3e 100%);
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  border-radius: 14px;
+  color: #aaa;
+}
+
+@media (max-width: 900px) {
+  nav {
+    padding: 15px 20px;
+  }
+
+  nav ul {
+    gap: 18px;
+  }
+
+  .hero {
+    padding: 50px 16px;
+  }
+
+  .hero h2 {
+    font-size: 38px;
+  }
+
+  #searchInput {
+    width: min(100%, 100%);
+  }
+
+  .movies-container,
+  .recommendation,
+  .watchlist-content {
+    padding: 30px 16px;
+  }
+
+  .recommendation-card,
+  .watchlist-empty {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 14px 16px;
+  }
+
+  nav h1 {
+    font-size: 24px;
+  }
+
+  nav ul {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero {
+    padding: 40px 14px;
+  }
+
+  .hero h2 {
+    font-size: 32px;
+  }
+
+  #searchInput {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  .movies-container {
+    gap: 18px;
+    padding: 24px 14px;
+  }
+
+  .movie-card {
+    border-radius: 14px;
+  }
+
+  .movie-card img {
+    height: 260px;
+  }
+
+  .movie-info {
+    padding: 14px;
+  }
+
+  .movie-info h3 {
+    font-size: 18px;
+  }
+
+  .movie-info p,
+  .movie-info button {
+    font-size: 14px;
+  }
+
+  .recommendation-card,
+  .watchlist-empty {
+    margin: 0 0 24px;
+  }
+
+  .watchlist-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .watchlist-item button {
+    width: 100%;
+    text-align: center;
+  }
+}
